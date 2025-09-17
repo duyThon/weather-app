@@ -1,0 +1,7 @@
+# be dependence
+be/node_modules/
+be/package-lock.json
+
+# env
+be/.env
+fe/.env
